@@ -65,7 +65,7 @@ We welcome contributions to the Weather App! Whether it's bug fixes, new feature
 1. Fork the repository on GitHub.
 2. Create a new branch for your feature or bugfix.
 3. Make your changes and commit them with clear messages.
-4. * Submit a pull request with a description of what you've done.
+4. Submit a pull request with a description of what you've done.
 
 Check the [issues page](https://github.com/Rahul2512002/Python-Weather-App/issues) for tasks that need attention.
 # Roadmap
